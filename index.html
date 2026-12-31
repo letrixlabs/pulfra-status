@@ -1,0 +1,666 @@
+<!DOCTYPE html><html lang="en" class="geist_151c7eb0-module__6iYX4a__variable" data-theme-mode="auto"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/Geist_Regular-s.p.40nwhrotoqrlc.ttf" as="font" crossorigin="" type="font/ttf"/><link rel="preload" href="/_next/static/media/Geist_SemiBold-s.p.23x7l04wrb53x.ttf" as="font" crossorigin="" type="font/ttf"/><link rel="preload" as="image" href="/images/logo.svg"/><link rel="stylesheet" href="/_next/static/chunks/15hlwnd6ubtrf.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/3z5q_p4msz2ha.js"/><script src="/_next/static/chunks/1rsn1dago3cd5.js" async=""></script><script src="/_next/static/chunks/3n7dm2ojtyzwn.js" async=""></script><script src="/_next/static/chunks/1x-nsevshtxxm.js" async=""></script><script src="/_next/static/chunks/turbopack-01fhazn8b_bq_.js" async=""></script><script src="/_next/static/chunks/27slg4b-iiqdh.js" async=""></script><script src="/_next/static/chunks/158myu8e_yme3.js" async=""></script><script src="/_next/static/chunks/20nka78aqgq-i.js" async=""></script><script src="/_next/static/chunks/1v0pd3-tdwb9c.js" async=""></script><meta name="next-size-adjust" content=""/><title>Status · Pulfra</title><meta name="description" content="All systems operational. Service status and incident history for Pulfra."/><link rel="canonical" href="https://status.pulfra.com/"/><link rel="alternate" type="application/rss+xml" href="https://status.pulfra.com/feed.xml" title="Pulfra status"/><meta property="og:title" content="Status · Pulfra"/><meta property="og:description" content="All systems operational. Service status and incident history for Pulfra."/><meta property="og:url" content="https://status.pulfra.com/"/><meta property="og:site_name" content="Pulfra"/><meta property="og:image" content="https://status.pulfra.com/og.png?v=bb4426af"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Pulfra status"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Status · Pulfra"/><meta name="twitter:description" content="All systems operational. Service status and incident history for Pulfra."/><meta name="twitter:image" content="https://status.pulfra.com/og.png?v=bb4426af"/><link rel="shortcut icon" href="/status-icon/operational.svg?v=2" type="image/svg+xml"/><link rel="icon" href="/status-icon/operational.svg?v=2" type="image/svg+xml"/><script>(function(){try{var m=document.documentElement.dataset.themeMode;var s=null;try{s=localStorage.getItem("pulfra_status_theme")}catch(e){}var t=(m==="light"||m==="dark")?m:((s==="light"||s==="dark")?s:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));document.documentElement.dataset.theme=t;}catch(e){}})();</script><style>html[data-theme-mode="auto"][data-theme="dark"] .sp-root { --sp-bg: #0A0D13 !important; --sp-surface: #10141C !important; --sp-panel: #0C1017 !important; --sp-line: #1E2430 !important; --sp-line-soft: #181D27 !important; --sp-line-strong: #2A3140 !important; --sp-hover-bg: rgba(233,236,242,0.04) !important; --sp-ink: #E9ECF2 !important; --sp-dim: #A0A8BA !important; --sp-faint: #80899C !important; --sp-track: #1B212C !important; --sp-green: #2FD19F !important; --sp-green-soft: #0F2721 !important; --sp-amber: #F5A524 !important; --sp-amber-soft: #2A2113 !important; --sp-amber-ring: #4A3617 !important; --sp-red: #FF6B66 !important; --sp-red-soft: #2C1718 !important; --sp-red-ring: #4D2224 !important; --sp-blue: #7AA2FF !important; --sp-blue-soft: #142036 !important; --sp-neutral: #A0A8BA !important; --sp-neutral-soft: rgba(233,236,242,0.04) !important; --sp-neutral-ring: #1E2430 !important; --sp-brand: #8B91E8 !important; --sp-accent-text: #A3A8F0 !important; --sp-on-accent: #0A0D13 !important; --sp-on-state: #0A0D13 !important; --sp-accent-user: #8B91E8 !important; --sp-shadow: none !important; --sp-selection: rgba(139,145,232,0.32) !important; --sp-font: var(--font-geist), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important; }
+@media (prefers-color-scheme: dark) { html[data-theme-mode="auto"]:not([data-theme="light"]) .sp-root { --sp-bg: #0A0D13 !important; --sp-surface: #10141C !important; --sp-panel: #0C1017 !important; --sp-line: #1E2430 !important; --sp-line-soft: #181D27 !important; --sp-line-strong: #2A3140 !important; --sp-hover-bg: rgba(233,236,242,0.04) !important; --sp-ink: #E9ECF2 !important; --sp-dim: #A0A8BA !important; --sp-faint: #80899C !important; --sp-track: #1B212C !important; --sp-green: #2FD19F !important; --sp-green-soft: #0F2721 !important; --sp-amber: #F5A524 !important; --sp-amber-soft: #2A2113 !important; --sp-amber-ring: #4A3617 !important; --sp-red: #FF6B66 !important; --sp-red-soft: #2C1718 !important; --sp-red-ring: #4D2224 !important; --sp-blue: #7AA2FF !important; --sp-blue-soft: #142036 !important; --sp-neutral: #A0A8BA !important; --sp-neutral-soft: rgba(233,236,242,0.04) !important; --sp-neutral-ring: #1E2430 !important; --sp-brand: #8B91E8 !important; --sp-accent-text: #A3A8F0 !important; --sp-on-accent: #0A0D13 !important; --sp-on-state: #0A0D13 !important; --sp-accent-user: #8B91E8 !important; --sp-shadow: none !important; --sp-selection: rgba(139,145,232,0.32) !important; --sp-font: var(--font-geist), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important; } }</style><script src="/_next/static/chunks/0cz1d0mv5g_q7.js" noModule=""></script></head><body><div hidden=""><!--$--><!--/$--></div><div class="sp-root" id="top" style="--sp-bg:#F7F8FA;--sp-surface:#FFFFFF;--sp-panel:#FAFBFC;--sp-line:#E3E6EC;--sp-line-soft:#EEF0F4;--sp-line-strong:#D3D7DF;--sp-hover-bg:rgba(13,16,23,0.035);--sp-ink:#0D1017;--sp-dim:#535B6A;--sp-faint:#656C7D;--sp-track:#E6E9EF;--sp-green:#0D7B55;--sp-green-soft:#E4F4ED;--sp-amber:#B14F0B;--sp-amber-soft:#FDF0E6;--sp-amber-ring:#F5D5BC;--sp-red:#C93A33;--sp-red-soft:#FBEAE8;--sp-red-ring:#F3C6C2;--sp-blue:#2F5BD3;--sp-blue-soft:#E9EFFC;--sp-neutral:#535B6A;--sp-neutral-soft:rgba(13,16,23,0.035);--sp-neutral-ring:#E3E6EC;--sp-brand:#565CD6;--sp-accent-text:#4A50C8;--sp-on-accent:#FFFFFF;--sp-on-state:#FFFFFF;--sp-accent-user:#565CD6;--sp-shadow:0 1px 2px rgba(13,16,23,0.04);--sp-selection:rgba(86,92,214,0.18);--sp-font:var(--font-geist), -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif"><style>
+.sp-root {
+  --sp-col: 820px;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--sp-bg);
+  color: var(--sp-ink);
+  font-family: var(--sp-font);
+  font-size: 14px;
+  line-height: 1.55;
+  letter-spacing: -0.006em;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  scrollbar-width: thin;
+  scrollbar-color: var(--sp-line-strong) transparent;
+}
+.sp-root *,
+.sp-root *::before,
+.sp-root *::after { box-sizing: border-box; }
+.sp-root ::selection { background: var(--sp-selection); }
+.sp-root ::-webkit-scrollbar { width: 11px; height: 11px; }
+.sp-root ::-webkit-scrollbar-thumb {
+  background: var(--sp-line-strong);
+  border-radius: 9px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+.sp-root ::-webkit-scrollbar-thumb:hover { background: var(--sp-faint); }
+.sp-root :focus:not(:focus-visible) { outline: none; }
+.sp-root :focus-visible {
+  outline: 2px solid var(--sp-accent-user);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+/* Zero-specificity reset so component rules below can set their own margins. */
+:where(.sp-root) :where(h1, h2, h3, p, dl, dd, ol, ul) { margin: 0; }
+.sp-num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+.sp-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ---- Shell ---- */
+.sp-shell { max-width: var(--sp-col); margin: 0 auto; padding-inline: 24px; }
+
+/* ---- Header ---- */
+.sp-header {
+  position: sticky; top: 0; z-index: 20;
+  border-bottom: 1px solid var(--sp-line);
+  background: color-mix(in srgb, var(--sp-surface) 86%, transparent);
+  backdrop-filter: blur(14px) saturate(1.5);
+  -webkit-backdrop-filter: blur(14px) saturate(1.5);
+}
+.sp-header-in {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-block: 14px;
+}
+.sp-brand {
+  display: flex; align-items: center; gap: 10px; min-width: 0;
+  color: var(--sp-ink); text-decoration: none;
+  border-radius: 8px; transition: opacity .14s ease;
+}
+a.sp-brand:hover { opacity: .8; }
+.sp-brand-mark {
+  width: 28px; height: 28px; border-radius: 8px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--sp-accent-user); color: var(--sp-on-accent);
+  font-weight: 700; font-size: 14px;
+}
+.sp-brand-img { background: transparent; object-fit: contain; }
+.sp-brand-name {
+  font-weight: 600; font-size: 15px; letter-spacing: -0.015em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.sp-nav { display: flex; align-items: center; gap: 4px; flex: none; }
+.sp-nav-link {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 8px 12px; border-radius: 8px;
+  color: var(--sp-dim); font-size: 13.5px; font-weight: 500; text-decoration: none;
+  transition: color .14s ease, background-color .14s ease;
+}
+.sp-nav-link:hover,
+.sp-nav-link[aria-current="page"] { color: var(--sp-ink); background: var(--sp-hover-bg); }
+.sp-btn-ink {
+  display: inline-flex; align-items: center;
+  margin-left: 4px; padding: 8px 14px; border: 0; border-radius: 8px;
+  background: var(--sp-ink); color: var(--sp-bg);
+  font: inherit; font-size: 13.5px; font-weight: 550; line-height: inherit;
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  appearance: none; -webkit-appearance: none;
+  transition: opacity .14s ease;
+}
+.sp-btn-ink:hover { opacity: .86; }
+/* The Auto theme toggle (AutoThemeSwitcher) */
+.sp-icon-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; flex: none;
+  border: 0; border-radius: 8px;
+  background: transparent; color: var(--sp-dim);
+  cursor: pointer;
+  transition: color .14s ease, background-color .14s ease;
+}
+.sp-icon-btn:hover { color: var(--sp-ink); background: var(--sp-hover-bg); }
+
+/* ---- Main ---- */
+.sp-main { padding-top: 56px; padding-bottom: 72px; }
+
+/* ---- Announcement ---- */
+.sp-notice {
+  display: flex; align-items: flex-start; gap: 10px;
+  margin-bottom: 36px; padding: 12px 16px;
+  border-radius: 12px; border: 1px solid color-mix(in srgb, var(--sp-state) 24%, transparent);
+  background: var(--sp-state-soft); color: var(--sp-ink);
+}
+.sp-notice-icon { flex: none; margin-top: 2px; color: var(--sp-state); }
+.sp-notice p { font-size: 13.5px; line-height: 1.5; }
+
+/* ---- Hero ---- */
+.sp-hero { display: flex; flex-direction: column; gap: 18px; }
+.sp-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px; font-weight: 550; color: var(--sp-state);
+}
+.sp-dot {
+  width: 10px; height: 10px; border-radius: 999px; flex: none;
+  background: var(--sp-state);
+  box-shadow: 0 0 0 4px var(--sp-state-soft);
+}
+.sp-h1 {
+  font-size: clamp(32px, 5.4vw, 48px); line-height: 1.06; font-weight: 600;
+  letter-spacing: -0.035em; text-wrap: balance; color: var(--sp-ink);
+  overflow-wrap: anywhere;
+}
+.sp-hero-sub { font-size: 15px; color: var(--sp-dim); max-width: 60ch; text-wrap: pretty; }
+.sp-hero-updated {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 1.5;
+  min-height: 1.5em;
+  color: var(--sp-faint);
+}
+.sp-hero-updated[data-error="true"] { color: var(--sp-dim); }
+
+/* Heartbeat */
+.sp-beat { position: relative; height: 72px; margin-top: 14px; }
+.sp-beat-trace { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; display: block; }
+.sp-beat-scroll { animation: sp-trace var(--sp-beat-dur, 21s) linear infinite; }
+.sp-beat[data-state="maintenance"] { --sp-beat-dur: 28s; --sp-ring-dur: 3.2s; }
+.sp-beat[data-state="partial"] { --sp-beat-dur: 15s; --sp-ring-dur: 1.6s; }
+.sp-beat[data-state="major"] { --sp-beat-dur: 11s; --sp-ring-dur: 1s; }
+.sp-beat-dot { position: absolute; right: -5px; top: 39px; width: 10px; height: 10px; }
+.sp-beat-core, .sp-beat-ring {
+  position: absolute; inset: 0; border-radius: 999px; background: var(--sp-state);
+}
+.sp-beat-ring { opacity: .5; animation: sp-ping var(--sp-ring-dur, 2.4s) ease-out infinite; }
+
+.sp-stats {
+  display: flex; flex-wrap: wrap; gap: 14px 48px; padding-top: 6px;
+}
+.sp-stat { display: flex; flex-direction: column-reverse; gap: 2px; }
+.sp-stat dt { font-size: 13px; color: var(--sp-faint); }
+.sp-stat dd { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; color: var(--sp-ink); }
+
+/* ---- Active incident ---- */
+.sp-active {
+  margin-top: 44px; padding: 22px 24px;
+  display: flex; flex-direction: column; gap: 14px;
+  border: 1px solid var(--sp-state-ring); border-radius: 16px;
+  background: var(--sp-state-soft);
+}
+.sp-active + .sp-active { margin-top: 16px; }
+.sp-active-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 8px 16px;
+}
+.sp-active-title { font-size: 17px; font-weight: 600; letter-spacing: -0.015em; min-width: 0; overflow-wrap: anywhere; }
+.sp-active-when { font-size: 13px; color: var(--sp-dim); }
+.sp-active-text { font-size: 14.5px; color: var(--sp-ink); max-width: 64ch; text-wrap: pretty; }
+.sp-pills { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.sp-pill {
+  padding: 4px 10px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 550; line-height: 1.4;
+  color: var(--sp-faint); background: transparent;
+  box-shadow: inset 0 0 0 1px var(--sp-line);
+}
+.sp-pill[data-s="done"] { color: var(--sp-dim); background: var(--sp-surface); }
+.sp-pill[data-s="current"] {
+  color: var(--sp-on-state); background: var(--sp-state); box-shadow: none; font-weight: 600;
+}
+
+/* ---- Shared meta line / chips / tags ---- */
+.sp-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--sp-faint); }
+.sp-chip {
+  display: inline-flex; align-items: center;
+  padding: 2px 9px; border-radius: 999px;
+  font-size: 12px; font-weight: 550; line-height: 1.5; white-space: nowrap;
+  color: var(--sp-state); background: var(--sp-state-soft);
+}
+.sp-tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.sp-tag {
+  padding: 2px 8px; border-radius: 6px; max-width: 100%;
+  font-size: 12px; font-weight: 500; color: var(--sp-dim);
+  box-shadow: inset 0 0 0 1px var(--sp-line);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* ---- Disclosure (incident updates) ---- */
+.sp-link-btn {
+  all: unset; box-sizing: border-box; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
+  margin: -4px -8px; padding: 4px 8px; border-radius: 8px;
+  font-size: 13px; font-weight: 550; color: var(--sp-accent-text);
+  transition: background-color .14s ease;
+}
+.sp-link-btn:hover { background: var(--sp-hover-bg); }
+.sp-disclose { display: flex; flex-direction: column; }
+.sp-disclose .sp-timeline { margin-top: 14px; }
+details.sp-details > summary { list-style: none; }
+details.sp-details > summary::-webkit-details-marker { display: none; }
+details.sp-details:not([open]) .sp-details-open { display: none; }
+details.sp-details[open] .sp-details-closed { display: none; }
+details.sp-details[open] > summary .sp-chev { transform: rotate(180deg); }
+.sp-rich p + p { margin-top: 8px; }
+.sp-rich a {
+  color: var(--sp-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  border-radius: 3px;
+}
+.sp-rich a:hover { opacity: .82; }
+.sp-archive-row { margin-top: 16px; }
+.sp-archive-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13.5px; font-weight: 550; color: var(--sp-accent-text);
+  text-decoration: none; border-radius: 6px; padding: 4px 2px;
+  transition: opacity .14s ease;
+}
+.sp-archive-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- Collapse + chevron ---- */
+.sp-collapse {
+  display: grid; grid-template-rows: 0fr;
+  transition: grid-template-rows .26s cubic-bezier(.4,0,.2,1);
+}
+[data-open="true"] > .sp-collapse { grid-template-rows: 1fr; }
+.sp-collapse > * { overflow: hidden; min-height: 0; }
+.sp-chev { flex: none; color: var(--sp-faint); transition: transform .2s ease; }
+[data-open="true"] > .sp-svc-head .sp-chev,
+[data-open="true"] > .sp-group-summary > .sp-svc-head .sp-chev,
+[data-open="true"] > .sp-link-btn .sp-chev { transform: rotate(180deg); }
+
+/* ---- Timeline ---- */
+.sp-timeline {
+  list-style: none; padding: 0 0 0 20px; margin-left: 5px;
+  border-left: 1px solid var(--sp-line);
+  display: flex; flex-direction: column; gap: 14px;
+}
+.sp-tl-item { position: relative; }
+.sp-tl-dot {
+  position: absolute; left: -25.5px; top: 5px; width: 10px; height: 10px; border-radius: 999px;
+  background: var(--sp-state); box-shadow: 0 0 0 3px var(--sp-bg);
+}
+.sp-active .sp-tl-dot { box-shadow: 0 0 0 3px color-mix(in srgb, var(--sp-state-soft) 100%, var(--sp-bg)); }
+.sp-tl-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.sp-tl-stage { font-size: 12.5px; font-weight: 600; color: var(--sp-state); }
+.sp-tl-time { font-size: 12.5px; color: var(--sp-faint); }
+.sp-tl-text { margin-top: 2px; font-size: 13.5px; color: var(--sp-dim); max-width: 64ch; text-wrap: pretty; }
+
+/* ---- Sections ---- */
+.sp-section { margin-top: 56px; }
+.sp-sec-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 8px 16px; margin-bottom: 16px;
+}
+.sp-h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.018em; }
+.sp-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--sp-faint); }
+.sp-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sp-legend i { width: 8px; height: 8px; border-radius: 2px; }
+
+/* ---- Cards ---- */
+.sp-groups { display: flex; flex-direction: column; gap: 16px; }
+.sp-card {
+  border: 1px solid var(--sp-line); border-radius: 16px;
+  background: var(--sp-surface); box-shadow: var(--sp-shadow);
+  overflow: hidden;
+}
+.sp-group-head {
+  padding: 12px 22px; border-bottom: 1px solid var(--sp-line-soft);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 6px 16px;
+}
+.sp-group-head-copy { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sp-group-title-text { font-size: 13px; font-weight: 550; color: var(--sp-dim); }
+.sp-group-desc { font-size: 12.5px; color: var(--sp-faint); }
+.sp-group-meta { font-size: 13px; color: var(--sp-faint); white-space: nowrap; }
+.sp-group-collapsible[data-open="true"] > .sp-group-summary > button.sp-svc-head {
+  background: var(--sp-hover-bg);
+}
+.sp-group-children {
+  border-top: 1px solid var(--sp-line-soft);
+  background: var(--sp-panel);
+}
+.sp-group-children > .sp-svc {
+  padding-left: 34px;
+  position: relative;
+}
+.sp-group-children > .sp-svc::before {
+  content: "";
+  position: absolute;
+  left: 22px;
+  top: 18px;
+  bottom: 16px;
+  width: 2px;
+  border-radius: 999px;
+  background: var(--sp-line);
+}
+
+/* ---- Service row ---- */
+.sp-svc { padding: 18px 22px 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.sp-svc + .sp-svc { border-top: 1px solid var(--sp-line-soft); }
+.sp-svc-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 6px 16px; min-height: 32px; margin: -6px 0;
+}
+button.sp-svc-head {
+  all: unset; box-sizing: border-box; cursor: pointer;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 6px 16px; min-height: 32px;
+  margin: -6px -10px; padding: 6px 10px; border-radius: 10px;
+  transition: background-color .14s ease;
+}
+button.sp-svc-head:hover,
+.sp-svc[data-open="true"] > button.sp-svc-head { background: var(--sp-hover-bg); }
+button.sp-svc-head:hover .sp-chev { color: var(--sp-dim); }
+.sp-svc-left { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; min-width: 0; }
+.sp-svc-name {
+  font-size: 15px; font-weight: 550; letter-spacing: -0.01em; color: var(--sp-ink);
+  min-width: 0; overflow-wrap: anywhere;
+}
+.sp-svc-ms { font-size: 13px; color: var(--sp-faint); white-space: nowrap; }
+.sp-svc-right { display: inline-flex; align-items: center; gap: 12px; }
+.sp-svc-right[data-pad] { padding-right: 28px; }
+.sp-svc-desc { font-size: 13px; color: var(--sp-dim); margin-top: -4px; }
+.sp-status {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 13px; font-weight: 550; color: var(--sp-state); white-space: nowrap;
+}
+.sp-status i { width: 7px; height: 7px; border-radius: 999px; background: var(--sp-state); }
+.sp-svc-strip { display: flex; flex-direction: column; gap: 8px; }
+
+/* ---- Uptime strip ---- */
+.sp-strip { display: flex; gap: 2px; height: 30px; width: 100%; }
+.sp-strip > span { flex: 1 1 0; min-width: 0; border-radius: 2px; transition: opacity .13s ease; }
+.sp-strip:hover > span { opacity: .55; }
+.sp-strip:hover > span:hover { opacity: 1; }
+.sp-strip-cap {
+  display: flex; justify-content: space-between; gap: 12px;
+  font-size: 12px; color: var(--sp-faint);
+}
+.sp-strip-cap b { color: var(--sp-dim); font-weight: 500; }
+
+/* ---- Response graph ---- */
+.sp-graph {
+  margin-top: 6px; padding: 18px 20px 14px;
+  display: flex; flex-direction: column; gap: 14px;
+  border: 1px solid var(--sp-line-soft); border-radius: 12px;
+  background: var(--sp-panel);
+}
+.sp-graph-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 8px 20px;
+}
+.sp-graph-title { font-size: 13.5px; font-weight: 600; color: var(--sp-ink); }
+.sp-graph-stats { display: flex; gap: 18px; font-size: 12.5px; color: var(--sp-faint); }
+.sp-graph-stats div { display: flex; gap: 6px; }
+.sp-graph-stats dd { color: var(--sp-ink); font-weight: 550; }
+.sp-graph-plot { position: relative; height: 150px; cursor: crosshair; touch-action: pan-y; }
+.sp-graph-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; display: block; }
+.sp-graph-x {
+  position: absolute; top: 0; bottom: 0; width: 1px; background: var(--sp-line-strong);
+  pointer-events: none;
+}
+.sp-graph-pt {
+  position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px;
+  border-radius: 999px; background: var(--sp-surface); pointer-events: none;
+}
+.sp-graph-tip {
+  position: absolute; top: -8px; transform: translate(-50%, -100%);
+  display: flex; flex-direction: column;
+  padding: 6px 10px; border-radius: 8px;
+  background: var(--sp-ink); color: var(--sp-bg);
+  font-size: 12px; line-height: 1.35; white-space: nowrap; pointer-events: none;
+  z-index: 2;
+}
+.sp-graph-tip[data-edge="start"] { transform: translate(0, -100%); }
+.sp-graph-tip[data-edge="end"] { transform: translate(-100%, -100%); }
+.sp-graph-tip b { font-weight: 600; }
+.sp-graph-tip span { opacity: .7; }
+.sp-graph-axis { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--sp-faint); }
+
+/* ---- Maintenance ---- */
+.sp-maint { padding: 16px 22px; display: flex; flex-direction: column; gap: 8px; }
+.sp-maint + .sp-maint { border-top: 1px solid var(--sp-line-soft); }
+.sp-maint-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.sp-maint-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; border-radius: 7px; flex: none;
+  background: var(--sp-blue-soft); color: var(--sp-blue);
+}
+.sp-maint-name { font-size: 15px; font-weight: 550; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+
+.sp-maint-text { font-size: 14px; color: var(--sp-dim); max-width: 62ch; text-wrap: pretty; white-space: pre-line; overflow-wrap: anywhere; }
+
+/* ---- Past incidents ---- */
+.sp-history > .sp-h2 { margin-bottom: 8px; }
+.sp-past {
+  display: flex; flex-wrap: wrap; gap: 6px 28px;
+  padding: 20px 0; border-top: 1px solid var(--sp-line);
+}
+.sp-past:last-child { border-bottom: 1px solid var(--sp-line); }
+.sp-past-date { flex: 0 0 112px; font-size: 13px; color: var(--sp-faint); padding-top: 2px; }
+.sp-past-body { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.sp-past-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.sp-past-title { font-size: 15px; font-weight: 550; letter-spacing: -0.01em; min-width: 0; overflow-wrap: anywhere; }
+.sp-past-text { font-size: 14px; color: var(--sp-dim); max-width: 62ch; text-wrap: pretty; }
+.sp-past .sp-meta { font-size: 12.5px; }
+.sp-past .sp-disclose { margin-top: 4px; }
+
+/* ---- Entry titles that link to their own page ---- */
+.sp-title-link {
+  color: inherit; border-radius: 4px;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;
+  text-decoration-color: var(--sp-line-strong);
+  transition: text-decoration-color .14s ease;
+}
+.sp-title-link:hover { text-decoration-color: currentColor; }
+
+/* ---- History, incident and maintenance pages ---- */
+.sp-page { display: flex; flex-direction: column; min-height: 100dvh; }
+.sp-page > .sp-main { flex: 1 0 auto; width: 100%; padding-top: 32px; }
+.sp-back {
+  display: inline-flex; align-items: center; gap: 4px;
+  margin: 0 0 20px -4px; padding: 4px 6px 4px 2px; border-radius: 8px;
+  color: var(--sp-dim); font-size: 13.5px; font-weight: 500; text-decoration: none;
+  transition: color .14s ease, background-color .14s ease;
+}
+.sp-back:hover { color: var(--sp-ink); background: var(--sp-hover-bg); }
+.sp-back svg { transform: rotate(90deg); }
+.sp-page-head { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.sp-page-title {
+  font-size: clamp(26px, 4.4vw, 34px); line-height: 1.14; font-weight: 600;
+  letter-spacing: -0.028em; text-wrap: balance; overflow-wrap: anywhere;
+}
+.sp-page-sub { font-size: 15px; color: var(--sp-dim); max-width: 60ch; text-wrap: pretty; }
+.sp-page-text {
+  font-size: 15px; max-width: 64ch; white-space: pre-line;
+  text-wrap: pretty; overflow-wrap: anywhere;
+}
+.sp-facts { margin-top: 32px; border-bottom: 1px solid var(--sp-line); }
+.sp-fact {
+  display: flex; flex-wrap: wrap; gap: 2px 28px;
+  padding: 12px 0; border-top: 1px solid var(--sp-line);
+}
+.sp-fact dt { flex: 0 0 112px; font-size: 13px; color: var(--sp-faint); padding-top: 1px; }
+.sp-fact dd { flex: 1 1 240px; min-width: 0; overflow-wrap: anywhere; }
+.sp-updates { margin-top: 44px; }
+.sp-updates > .sp-h2 { margin-bottom: 18px; }
+.sp-updates .sp-tl-text { overflow-wrap: anywhere; }
+.sp-month { margin-top: 44px; }
+.sp-month > .sp-h2 { margin-bottom: 8px; }
+.sp-pager {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px;
+  margin-top: 28px;
+}
+.sp-pager-status { grid-column: 2; font-size: 13px; color: var(--sp-faint); }
+.sp-pager-link {
+  display: inline-flex; align-items: center; justify-self: start;
+  height: 40px; padding: 0 16px; border-radius: 10px;
+  border: 1px solid var(--sp-line-strong); background: var(--sp-surface); color: var(--sp-ink);
+  font-size: 13.5px; font-weight: 550; text-decoration: none;
+  transition: border-color .14s ease, background-color .14s ease;
+}
+.sp-pager-link:hover { border-color: var(--sp-faint); background: var(--sp-hover-bg); }
+.sp-pager-link[rel="next"] { grid-column: 3; justify-self: end; }
+.sp-pager-link[rel="prev"] { grid-column: 1; grid-row: 1; }
+
+/* ---- Empty state ---- */
+.sp-empty {
+  margin-top: 8px; padding: 20px 22px;
+  display: flex; align-items: center; gap: 14px;
+  border: 1px solid var(--sp-line); border-radius: 16px; background: var(--sp-surface);
+}
+.sp-empty-mark {
+  width: 32px; height: 32px; border-radius: 999px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--sp-green-soft); color: var(--sp-green);
+}
+.sp-empty-t { font-size: 14.5px; font-weight: 550; color: var(--sp-ink); }
+.sp-empty-s { font-size: 13px; color: var(--sp-dim); }
+
+/* ---- Subscribe ---- */
+/* ---- Subscribe dialog ---- */
+.sp-dialog {
+  width: min(460px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px);
+  margin: auto; padding: 0; overflow: auto;
+  border: 1px solid var(--sp-line); border-radius: 16px;
+  background: var(--sp-surface); color: var(--sp-ink);
+  box-shadow: 0 24px 64px -16px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.08);
+  font-family: var(--sp-font); font-variant-numeric: tabular-nums;
+  opacity: 1; transform: none;
+  transition: opacity .18s ease, transform .22s cubic-bezier(.16,1,.3,1), overlay .22s allow-discrete, display .22s allow-discrete;
+}
+.sp-dialog:not([open]) { opacity: 0; transform: translateY(8px) scale(.98); }
+@starting-style { .sp-dialog[open] { opacity: 0; transform: translateY(8px) scale(.98); } }
+.sp-dialog::backdrop {
+  background: color-mix(in srgb, var(--sp-bg) 55%, rgba(0,0,0,.45));
+  backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+}
+.sp-dialog-body { position: relative; padding: 24px; display: flex; flex-direction: column; }
+.sp-dialog-icon {
+  width: 36px; height: 36px; border-radius: 10px; margin-bottom: 14px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: color-mix(in srgb, var(--sp-accent-user) 14%, transparent); color: var(--sp-accent-user);
+}
+.sp-dialog-t { font-size: 18px; font-weight: 600; letter-spacing: -0.018em; padding-right: 32px; }
+.sp-dialog-s { margin: 4px 0 18px; font-size: 13.5px; color: var(--sp-dim); text-wrap: pretty; }
+.sp-dialog-close { position: absolute; top: 14px; right: 14px; }
+/* Lock page scroll while open, but keep the scrollbar's space reserved so the
+   page doesn't jump sideways when the scrollbar disappears and returns. */
+html:has(.sp-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.sp-form { min-width: 0; display: flex; flex-wrap: wrap; gap: 8px; position: relative; }
+.sp-input {
+  flex: 1 1 12ch; min-width: 0; height: 44px; padding: 0 14px; border-radius: 10px;
+  border: 1px solid var(--sp-line-strong); background: var(--sp-bg); color: var(--sp-ink);
+  font: inherit; font-size: 14px; caret-color: var(--sp-accent-user); outline: none;
+  transition: border-color .14s ease, box-shadow .14s ease;
+}
+/* The input draws its own focus ring (below); skip the global outline. */
+.sp-root .sp-input:focus-visible { outline: none; }
+.sp-input::placeholder { color: var(--sp-faint); }
+.sp-input:hover { border-color: var(--sp-faint); }
+.sp-input:focus {
+  border-color: var(--sp-accent-user);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--sp-accent-user) 20%, transparent);
+}
+.sp-form[data-invalid="true"] .sp-input { border-color: var(--sp-red); box-shadow: 0 0 0 3px var(--sp-red-soft); }
+.sp-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none;
+  height: 44px; padding: 0 18px; border: 0; border-radius: 10px;
+  background: var(--sp-accent-user); color: var(--sp-on-accent);
+  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  transition: filter .14s ease, opacity .14s ease;
+}
+.sp-btn:hover { filter: brightness(1.08); }
+.sp-btn:active { filter: brightness(.96); }
+.sp-btn:disabled { cursor: default; opacity: .65; filter: none; }
+.sp-form-err { flex-basis: 100%; color: var(--sp-red); font-size: 12.5px; }
+.sp-form-ok {
+  min-width: 0;
+  display: flex; align-items: flex-start; gap: 8px;
+  font-size: 13.5px; color: var(--sp-ink);
+}
+.sp-form-ok i { color: var(--sp-green); display: inline-flex; flex: none; margin-top: 2px; }
+.sp-form-ok strong { font-weight: 600; overflow-wrap: anywhere; }
+.sp-spin {
+  width: 13px; height: 13px; border-radius: 999px;
+  border: 2px solid color-mix(in srgb, var(--sp-on-accent) 40%, transparent);
+  border-top-color: var(--sp-on-accent);
+  animation: sp-spin .6s linear infinite;
+}
+
+/* ---- Footer ---- */
+.sp-footer { border-top: 1px solid var(--sp-line); }
+.sp-footer-in {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px 16px; padding-top: 22px; padding-bottom: 28px;
+  font-size: 13px; color: var(--sp-faint);
+}
+.sp-footer-meta { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
+.sp-footer-link { color: var(--sp-dim); text-decoration: none; border-radius: 4px; transition: color .14s ease; }
+.sp-footer-link:hover { color: var(--sp-ink); text-decoration: underline; text-underline-offset: 3px; }
+.sp-footer-rss { display: inline-flex; align-items: center; gap: 5px; }
+.sp-powered {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 10px 6px 8px; margin: -6px -10px -6px 0; border-radius: 8px;
+  color: var(--sp-dim); text-decoration: none;
+  transition: background-color .14s ease;
+}
+.sp-powered:hover { background: var(--sp-hover-bg); }
+.sp-powered-mark { flex: none; color: var(--sp-brand); }
+.sp-powered b { font-weight: 600; color: var(--sp-ink); letter-spacing: -0.01em; }
+
+/* ---- Motion ---- */
+@keyframes sp-trace { from { transform: translateX(0); } to { transform: translateX(-3000px); } }
+@keyframes sp-ping {
+  0%   { transform: scale(1); opacity: .5; }
+  70%  { transform: scale(2.8); opacity: 0; }
+  100% { transform: scale(2.8); opacity: 0; }
+}
+@keyframes sp-spin { to { transform: rotate(360deg); } }
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .sp-main { padding-top: 44px; }
+}
+@media (max-width: 640px) {
+  .sp-shell { padding-inline: 18px; }
+  .sp-header-in { flex-wrap: wrap; gap: 10px 12px; padding-block: 12px; }
+  .sp-brand { flex: 1 1 auto; max-width: 100%; }
+  .sp-brand-name {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: anywhere;
+    line-height: 1.25;
+  }
+  .sp-nav { gap: 6px; margin-left: auto; }
+  .sp-btn-ink { margin-left: 0; }
+  .sp-hide-sm { display: none; }
+  .sp-nav-link { padding-inline: 10px; }
+  .sp-main { padding-top: 36px; padding-bottom: 56px; }
+  .sp-hero { gap: 16px; }
+  .sp-hero-sub { font-size: 14.5px; }
+  .sp-beat { height: 60px; margin-top: 8px; }
+  .sp-beat-dot { top: 31.5px; }
+  .sp-stats { gap: 14px 32px; }
+  .sp-stat dd { font-size: 20px; }
+  .sp-active { margin-top: 36px; padding: 18px; }
+  .sp-pills { gap: 5px; }
+  .sp-pill { padding: 3px 8px; font-size: 12px; }
+  .sp-section { margin-top: 44px; }
+  .sp-legend { display: none; }
+  .sp-group-head { padding-inline: 18px; }
+  .sp-group-children > .sp-svc { padding-left: 28px; }
+  .sp-group-children > .sp-svc::before { left: 18px; }
+  .sp-svc, .sp-maint { padding-inline: 18px; }
+  .sp-strip { gap: 1.5px; height: 28px; }
+  .sp-strip > span { border-radius: 1.5px; }
+  .sp-graph { padding: 14px 14px 12px; }
+  .sp-graph-axis [data-odd] { display: none; }
+  .sp-past-date { flex-basis: 100%; padding-top: 0; }
+  .sp-page > .sp-main { padding-top: 24px; }
+  .sp-fact dt { flex-basis: 100%; }
+  .sp-month { margin-top: 36px; }
+  .sp-dialog-body { padding: 20px 18px; }
+  .sp-footer-in { flex-direction: column; align-items: flex-start; }
+  .sp-powered { margin: -6px 0 -6px -8px; }
+}
+@media (max-width: 380px) {
+  .sp-form .sp-btn { flex: 1 1 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-root *, .sp-root *::before, .sp-root *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+  /* A still trace and a solid dot: same information, no movement. */
+  .sp-beat-scroll, .sp-beat-ring { animation: none !important; }
+  .sp-beat-ring { display: none; }
+}
+</style><header class="sp-header"><div class="sp-shell sp-header-in"><a class="sp-brand" href="https://pulfra.com" target="_blank" rel="noopener noreferrer"><img class="sp-brand-mark sp-brand-img" src="/images/logo.svg" alt=""/><span class="sp-brand-name">Pulfra</span></a><nav class="sp-nav" aria-label="Status page"><a class="sp-nav-link sp-hide-sm" href="#history">History</a><a class="sp-nav-link sp-hide-sm" href="https://pulfra.com" target="_blank" rel="noopener noreferrer">Website<svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4"></path><path d="M13.5 2.5L7.5 8.5"></path><path d="M6.5 3.5h-2.5a1.5 1.5 0 0 0-1.5 1.5v7a1.5 1.5 0 0 0 1.5 1.5h7a1.5 1.5 0 0 0 1.5-1.5V9.5"></path></svg></a><button type="button" class="sp-icon-btn" aria-label="Switch to dark mode" title="Switch to dark mode"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7Z"></path></svg></button></nav></div></header><main class="sp-shell sp-main"><section class="sp-hero" aria-labelledby="sp-h1" style="--sp-state:var(--sp-green);--sp-state-soft:var(--sp-green-soft, var(--sp-hover-bg));--sp-state-ring:var(--sp-green-ring, var(--sp-line))"><div class="sp-eyebrow"><span class="sp-dot" aria-hidden="true"></span><span>Operational</span></div><h1 id="sp-h1" class="sp-h1">All systems operational</h1><p class="sp-hero-sub sp-num">Every service is responding normally.<span class="sp-hero-updated sp-num">Updated <!-- -->Dec 31, 2026 · 23:32 UTC<!-- -->.</span></p><div class="sp-beat" data-state="operational" aria-hidden="true"><svg class="sp-beat-trace" viewBox="0 0 1000 72" preserveAspectRatio="none"><defs><linearGradient id="sp-beat-grad-operational" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset="0.5" stop-color="#fff" stop-opacity="0.4"></stop><stop offset="0.97" stop-color="#fff" stop-opacity="1"></stop><stop offset="1" stop-color="#fff" stop-opacity="0"></stop></linearGradient><mask id="sp-beat-mask-operational" maskUnits="userSpaceOnUse" x="0" y="-20" width="1000" height="112"><rect x="0" y="-20" width="1000" height="112" fill="url(#sp-beat-grad-operational)"></rect></mask></defs><line x1="0" x2="1000" y1="44" y2="44" stroke="var(--sp-line)" stroke-width="1" vector-effect="non-scaling-stroke"></line><g mask="url(#sp-beat-mask-operational)"><g class="sp-beat-scroll"><path d="M0.0 44.0 L8.0 44.0 L14.0 41.8 L20.0 44.0 L26.0 45.5 L30.0 16.6 L35.8 53.8 L41.0 44.0 L52.0 44.0 L60.1 36.6 L70.0 44.0 L92.6 43.6 L111.7 44.4 L129.6 43.8 L147.5 44.0 L153.5 40.7 L159.5 44.0 L165.5 45.5 L169.5 14.6 L174.9 57.2 L180.5 44.0 L191.5 44.0 L200.9 39.7 L209.5 44.0 L233.3 44.0 L252.5 43.7 L279.7 43.1 L294.3 44.0 L300.3 39.5 L306.3 44.0 L312.3 45.5 L316.3 20.3 L322.1 55.5 L327.3 44.0 L338.3 44.0 L348.6 39.9 L356.3 44.0 L373.7 44.2 L403.1 43.7 L431.0 43.1 L437.0 44.0 L443.0 38.7 L449.0 44.0 L455.0 45.5 L459.0 12.7 L464.4 57.0 L470.0 44.0 L481.0 44.0 L490.8 38.9 L499.0 44.0 L525.3 44.9 L552.5 43.9 L572.0 44.2 L588.4 44.8 L604.8 44.0 L610.8 38.9 L616.8 44.0 L622.8 45.5 L626.8 11.1 L633.1 54.0 L637.8 44.0 L648.8 44.0 L659.5 40.0 L666.8 44.0 L692.3 44.0 L720.2 43.9 L743.1 44.9 L749.1 44.0 L755.1 40.2 L761.1 44.0 L767.1 45.5 L771.1 17.0 L776.2 57.1 L782.1 44.0 L793.1 44.0 L798.4 39.1 L811.1 44.0 L828.6 43.7 L852.3 43.8 L874.9 43.3 L896.2 43.4 L909.7 44.0 L915.7 38.8 L921.7 44.0 L927.7 45.5 L931.7 14.8 L938.7 55.3 L942.7 44.0 L953.7 44.0 L964.7 39.6 L971.7 44.0 L995.6 43.8 L1023.7 44.3 L1046.7 43.7 L1067.3 44.0 L1073.3 38.6 L1079.3 44.0 L1085.3 45.5 L1089.3 15.4 L1096.1 53.4 L1100.3 44.0 L1111.3 44.0 L1117.1 37.7 L1129.3 44.0 L1158.7 44.3 L1178.8 44.6 L1188.6 44.0 L1194.6 40.3 L1200.6 44.0 L1206.6 45.5 L1210.6 17.8 L1216.1 57.5 L1221.6 44.0 L1232.6 44.0 L1238.2 38.0 L1250.6 44.0 L1278.9 43.6 L1305.5 43.7 L1333.5 43.9 L1347.6 44.0 L1353.6 41.9 L1359.6 44.0 L1365.6 45.5 L1369.6 23.1 L1375.1 51.8 L1380.6 44.0 L1391.6 44.0 L1401.4 37.8 L1409.6 44.0 L1434.5 44.9 L1457.4 44.5 L1478.2 44.0 L1484.2 40.3 L1490.2 44.0 L1496.2 45.5 L1500.2 20.6 L1505.7 56.0 L1511.2 44.0 L1522.2 44.0 L1530.2 39.0 L1540.2 44.0 L1562.6 43.6 L1585.5 44.0 L1603.1 44.2 L1626.8 44.0 L1632.8 40.0 L1638.8 44.0 L1644.8 45.5 L1648.8 11.3 L1655.4 55.0 L1659.8 44.0 L1670.8 44.0 L1678.1 39.1 L1688.8 44.0 L1712.8 43.8 L1731.6 44.0 L1744.9 44.0 L1750.9 41.4 L1756.9 44.0 L1762.9 45.5 L1766.9 9.8 L1773.6 54.3 L1777.9 44.0 L1788.9 44.0 L1798.3 36.6 L1806.9 44.0 L1826.9 43.5 L1847.3 44.8 L1871.1 44.0 L1877.1 40.5 L1883.1 44.0 L1889.1 45.5 L1893.1 13.1 L1899.0 55.4 L1904.1 44.0 L1915.1 44.0 L1924.6 37.9 L1933.1 44.0 L1960.1 44.5 L1983.9 44.0 L1989.9 40.3 L1995.9 44.0 L2001.9 45.5 L2005.9 22.8 L2010.9 56.9 L2016.9 44.0 L2027.9 44.0 L2038.0 37.5 L2045.9 44.0 L2074.5 43.5 L2092.9 43.8 L2115.5 44.9 L2142.0 43.9 L2153.3 44.0 L2159.3 39.9 L2165.3 44.0 L2171.3 45.5 L2175.3 20.5 L2180.9 55.4 L2186.3 44.0 L2197.3 44.0 L2202.8 36.0 L2215.3 44.0 L2244.7 44.6 L2261.7 44.1 L2286.6 44.6 L2292.6 44.0 L2298.6 41.4 L2304.6 44.0 L2310.6 45.5 L2314.6 15.9 L2320.9 54.1 L2325.6 44.0 L2336.6 44.0 L2342.4 36.4 L2354.6 44.0 L2375.4 44.3 L2403.2 43.1 L2427.1 44.7 L2437.2 44.0 L2443.2 41.4 L2449.2 44.0 L2455.2 45.5 L2459.2 11.4 L2465.7 56.8 L2470.2 44.0 L2481.2 44.0 L2490.9 39.2 L2499.2 44.0 L2525.2 44.6 L2546.5 43.7 L2554.9 44.0 L2560.9 41.7 L2566.9 44.0 L2572.9 45.5 L2576.9 15.8 L2583.5 53.0 L2587.9 44.0 L2598.9 44.0 L2609.8 37.9 L2616.9 44.0 L2646.2 44.7 L2667.4 44.7 L2690.1 44.3 L2698.1 44.0 L2704.1 41.5 L2710.1 44.0 L2716.1 45.5 L2720.1 13.0 L2725.1 57.2 L2731.1 44.0 L2742.1 44.0 L2749.1 36.5 L2760.1 44.0 L2785.8 44.8 L2812.7 43.1 L2828.8 44.0 L2844.8 44.0 L2868.3 44.0 L2874.3 40.3 L2880.3 44.0 L2886.3 45.5 L2890.3 14.5 L2895.7 55.0 L2901.3 44.0 L2912.3 44.0 L2922.1 39.0 L2930.3 44.0 L2946.9 44.7 L2968.6 44.8 L3000.0 44.0 L3008.0 44.0 L3014.0 41.8 L3020.0 44.0 L3026.0 45.5 L3030.0 16.6 L3035.8 53.8 L3041.0 44.0 L3052.0 44.0 L3060.1 36.6 L3070.0 44.0 L3092.6 43.6 L3111.7 44.4 L3129.6 43.8 L3147.5 44.0 L3153.5 40.7 L3159.5 44.0 L3165.5 45.5 L3169.5 14.6 L3174.9 57.2 L3180.5 44.0 L3191.5 44.0 L3200.9 39.7 L3209.5 44.0 L3233.3 44.0 L3252.5 43.7 L3279.7 43.1 L3294.3 44.0 L3300.3 39.5 L3306.3 44.0 L3312.3 45.5 L3316.3 20.3 L3322.1 55.5 L3327.3 44.0 L3338.3 44.0 L3348.6 39.9 L3356.3 44.0 L3373.7 44.2 L3403.1 43.7 L3431.0 43.1 L3437.0 44.0 L3443.0 38.7 L3449.0 44.0 L3455.0 45.5 L3459.0 12.7 L3464.4 57.0 L3470.0 44.0 L3481.0 44.0 L3490.8 38.9 L3499.0 44.0 L3525.3 44.9 L3552.5 43.9 L3572.0 44.2 L3588.4 44.8 L3604.8 44.0 L3610.8 38.9 L3616.8 44.0 L3622.8 45.5 L3626.8 11.1 L3633.1 54.0 L3637.8 44.0 L3648.8 44.0 L3659.5 40.0 L3666.8 44.0 L3692.3 44.0 L3720.2 43.9 L3743.1 44.9 L3749.1 44.0 L3755.1 40.2 L3761.1 44.0 L3767.1 45.5 L3771.1 17.0 L3776.2 57.1 L3782.1 44.0 L3793.1 44.0 L3798.4 39.1 L3811.1 44.0 L3828.6 43.7 L3852.3 43.8 L3874.9 43.3 L3896.2 43.4 L3909.7 44.0 L3915.7 38.8 L3921.7 44.0 L3927.7 45.5 L3931.7 14.8 L3938.7 55.3 L3942.7 44.0 L3953.7 44.0 L3964.7 39.6 L3971.7 44.0 L3995.6 43.8 L4023.7 44.3 L4046.7 43.7 L4067.3 44.0 L4073.3 38.6 L4079.3 44.0 L4085.3 45.5 L4089.3 15.4 L4096.1 53.4 L4100.3 44.0 L4111.3 44.0 L4117.1 37.7 L4129.3 44.0 L4158.7 44.3 L4178.8 44.6 L4188.6 44.0 L4194.6 40.3 L4200.6 44.0 L4206.6 45.5 L4210.6 17.8 L4216.1 57.5 L4221.6 44.0 L4232.6 44.0 L4238.2 38.0 L4250.6 44.0 L4278.9 43.6 L4305.5 43.7 L4333.5 43.9 L4347.6 44.0 L4353.6 41.9 L4359.6 44.0 L4365.6 45.5 L4369.6 23.1 L4375.1 51.8 L4380.6 44.0 L4391.6 44.0 L4401.4 37.8 L4409.6 44.0 L4434.5 44.9 L4457.4 44.5 L4478.2 44.0 L4484.2 40.3 L4490.2 44.0 L4496.2 45.5 L4500.2 20.6 L4505.7 56.0 L4511.2 44.0 L4522.2 44.0 L4530.2 39.0 L4540.2 44.0 L4562.6 43.6 L4585.5 44.0 L4603.1 44.2 L4626.8 44.0 L4632.8 40.0 L4638.8 44.0 L4644.8 45.5 L4648.8 11.3 L4655.4 55.0 L4659.8 44.0 L4670.8 44.0 L4678.1 39.1 L4688.8 44.0 L4712.8 43.8 L4731.6 44.0 L4744.9 44.0 L4750.9 41.4 L4756.9 44.0 L4762.9 45.5 L4766.9 9.8 L4773.6 54.3 L4777.9 44.0 L4788.9 44.0 L4798.3 36.6 L4806.9 44.0 L4826.9 43.5 L4847.3 44.8 L4871.1 44.0 L4877.1 40.5 L4883.1 44.0 L4889.1 45.5 L4893.1 13.1 L4899.0 55.4 L4904.1 44.0 L4915.1 44.0 L4924.6 37.9 L4933.1 44.0 L4960.1 44.5 L4983.9 44.0 L4989.9 40.3 L4995.9 44.0 L5001.9 45.5 L5005.9 22.8 L5010.9 56.9 L5016.9 44.0 L5027.9 44.0 L5038.0 37.5 L5045.9 44.0 L5074.5 43.5 L5092.9 43.8 L5115.5 44.9 L5142.0 43.9 L5153.3 44.0 L5159.3 39.9 L5165.3 44.0 L5171.3 45.5 L5175.3 20.5 L5180.9 55.4 L5186.3 44.0 L5197.3 44.0 L5202.8 36.0 L5215.3 44.0 L5244.7 44.6 L5261.7 44.1 L5286.6 44.6 L5292.6 44.0 L5298.6 41.4 L5304.6 44.0 L5310.6 45.5 L5314.6 15.9 L5320.9 54.1 L5325.6 44.0 L5336.6 44.0 L5342.4 36.4 L5354.6 44.0 L5375.4 44.3 L5403.2 43.1 L5427.1 44.7 L5437.2 44.0 L5443.2 41.4 L5449.2 44.0 L5455.2 45.5 L5459.2 11.4 L5465.7 56.8 L5470.2 44.0 L5481.2 44.0 L5490.9 39.2 L5499.2 44.0 L5525.2 44.6 L5546.5 43.7 L5554.9 44.0 L5560.9 41.7 L5566.9 44.0 L5572.9 45.5 L5576.9 15.8 L5583.5 53.0 L5587.9 44.0 L5598.9 44.0 L5609.8 37.9 L5616.9 44.0 L5646.2 44.7 L5667.4 44.7 L5690.1 44.3 L5698.1 44.0 L5704.1 41.5 L5710.1 44.0 L5716.1 45.5 L5720.1 13.0 L5725.1 57.2 L5731.1 44.0 L5742.1 44.0 L5749.1 36.5 L5760.1 44.0 L5785.8 44.8 L5812.7 43.1 L5828.8 44.0 L5844.8 44.0 L5868.3 44.0 L5874.3 40.3 L5880.3 44.0 L5886.3 45.5 L5890.3 14.5 L5895.7 55.0 L5901.3 44.0 L5912.3 44.0 L5922.1 39.0 L5930.3 44.0 L5946.9 44.7 L5968.6 44.8 L6000.0 44.0" fill="none" stroke="var(--sp-state)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></g></g></svg><span class="sp-beat-dot"><span class="sp-beat-ring"></span><span class="sp-beat-core"></span></span></div></section><section class="sp-section" aria-labelledby="sp-services"><div class="sp-sec-head"><h2 id="sp-services" class="sp-h2">Services</h2></div><div class="sp-groups"><div class="sp-card" role="group"><div class="sp-svc"><div class="sp-svc-head"><span class="sp-svc-left"><span class="sp-svc-name">App</span></span><span class="sp-svc-right"><span class="sp-status" style="--sp-state:var(--sp-green);--sp-state-soft:var(--sp-green-soft, var(--sp-hover-bg));--sp-state-ring:var(--sp-green-ring, var(--sp-line))"><i aria-hidden="true"></i>Operational</span></span></div><p class="sp-svc-desc">Web app and dashboard</p></div><div class="sp-svc"><div class="sp-svc-head"><span class="sp-svc-left"><span class="sp-svc-name">Checks</span></span><span class="sp-svc-right"><span class="sp-status" style="--sp-state:var(--sp-green);--sp-state-soft:var(--sp-green-soft, var(--sp-hover-bg));--sp-state-ring:var(--sp-green-ring, var(--sp-line))"><i aria-hidden="true"></i>Operational</span></span></div><p class="sp-svc-desc">Uptime checks and scheduling</p></div><div class="sp-svc"><div class="sp-svc-head"><span class="sp-svc-left"><span class="sp-svc-name">Alerts</span></span><span class="sp-svc-right"><span class="sp-status" style="--sp-state:var(--sp-green);--sp-state-soft:var(--sp-green-soft, var(--sp-hover-bg));--sp-state-ring:var(--sp-green-ring, var(--sp-line))"><i aria-hidden="true"></i>Operational</span></span></div><p class="sp-svc-desc">Incident alerts and notifications</p></div><div class="sp-svc"><div class="sp-svc-head"><span class="sp-svc-left"><span class="sp-svc-name">API</span></span><span class="sp-svc-right"><span class="sp-status" style="--sp-state:var(--sp-green);--sp-state-soft:var(--sp-green-soft, var(--sp-hover-bg));--sp-state-ring:var(--sp-green-ring, var(--sp-line))"><i aria-hidden="true"></i>Operational</span></span></div><p class="sp-svc-desc">Public API</p></div><div class="sp-svc"><div class="sp-svc-head"><span class="sp-svc-left"><span class="sp-svc-name">Status pages</span></span><span class="sp-svc-right"><span class="sp-status" style="--sp-state:var(--sp-green);--sp-state-soft:var(--sp-green-soft, var(--sp-hover-bg));--sp-state-ring:var(--sp-green-ring, var(--sp-line))"><i aria-hidden="true"></i>Operational</span></span></div><p class="sp-svc-desc">Hosted customer status pages</p></div></div></div></section><section class="sp-section sp-history" id="history" aria-labelledby="sp-history"><h2 id="sp-history" class="sp-h2">History</h2><div class="sp-empty"><span class="sp-empty-mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5L6.25 11.75L13 4.5"></path></svg></span><div><div class="sp-empty-t">No <!-- -->incidents in the last<!-- --> <!-- -->90 days</div><div class="sp-empty-s">No incidents have been reported.</div></div></div></section></main><footer class="sp-footer"><div class="sp-shell sp-footer-in"><span class="sp-footer-meta"><span>© <!-- -->2026<!-- --> <!-- -->Pulfra</span><a class="sp-footer-link" href="mailto:hello@pulfra.com">Contact support</a><a class="sp-footer-link sp-footer-rss" href="/feed.xml"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5a9 9 0 0 1 9 9"></path><path d="M3.5 7.5a5 5 0 0 1 5 5"></path><circle cx="4" cy="12" r="0.9" fill="currentColor" stroke="none"></circle></svg>RSS feed</a></span><a class="sp-powered" href="https://pulfra.com" target="_blank" rel="noopener noreferrer"><span>Powered by</span><svg width="14" height="14" viewBox="0 0 2007 2048" fill="currentColor" class="sp-powered-mark" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M 361.332 51.1617 C 358.448 51.1642 355.565 51.2582 352.688 51.4436 C 275.334 54.9252 207.596 84.697 154.869 142.053 C 115.051 185.492 88.992 239.752 79.9792 297.985 C 75.5667 325.436 75.5909 350.034 75.6174 376.972 C 75.621 380.6 75.6246 384.271 75.6174 387.997 L 75.4936 477.658 L 75.4011 795.254 L 75.5188 1349.09 L 75.59 1534.01 C 75.5937 1543.2 75.5266 1552.81 75.4582 1562.59 C 75.2776 1588.42 75.0884 1615.47 76.173 1639.27 C 79.0962 1717.87 113.124 1792.08 170.769 1845.59 C 215.774 1886.98 273.091 1912.5 333.962 1918.25 C 353.163 1919.98 375.244 1919.86 395.724 1919.74 C 400.487 1919.72 405.163 1919.69 409.696 1919.69 L 522.191 1919.83 L 522.273 1587.66 L 522.239 1488.8 C 522.239 1484.72 522.107 1480.15 521.965 1475.27 C 520.975 1441.14 519.543 1391.73 559.827 1388.3 C 578.937 1386.68 599.851 1386.91 620.001 1387.12 C 626.452 1387.19 632.825 1387.26 639.035 1387.27 L 799.953 1386.96 L 799.919 1919.69 L 1058.5 1919.72 L 1428.4 1919.63 L 1537.04 1919.65 C 1542.12 1919.65 1547.2 1919.67 1552.27 1919.69 C 1586.5 1919.85 1620.56 1920.01 1654.11 1912.13 C 1704.58 1900.06 1750.74 1874.31 1787.52 1837.7 C 1830 1795.31 1858.51 1740.95 1869.24 1681.91 C 1874.28 1654.11 1874.22 1631.87 1874.15 1604.98 C 1874.14 1602.11 1874.13 1599.19 1874.13 1596.2 L 1874.07 1522.2 L 1874.09 1271.73 L 1874.04 364.875 C 1873.68 270.28 1851.74 199.225 1783.02 129.426 C 1745.38 91.1994 1689.13 64.022 1636.7 54.93 C 1614.33 51.052 1589.45 51.0772 1566.38 51.1005 C 1564.9 51.102 1563.42 51.1035 1561.95 51.1039 L 1491.76 51.1218 L 1248.8 51.1251 L 361.332 51.1617 Z M 696.899 495.612 C 680.523 495.201 660.877 494.707 649.695 496.42 C 613.211 498.983 579.284 516.089 555.53 543.899 C 539.428 562.679 528.735 585.483 524.595 609.871 C 522.011 625.147 522.267 654.09 522.456 675.58 C 522.499 680.375 522.538 684.799 522.541 688.618 L 522.347 812.541 L 522.422 991.944 C 522.428 997.155 522.428 1002.37 522.427 1007.59 C 522.424 1033.99 522.422 1060.46 523.301 1086.75 C 523.866 1103.64 536.831 1119.62 553.666 1121.87 C 562.961 1123.11 573.653 1123.03 583.601 1122.95 C 586.036 1122.94 588.427 1122.92 590.741 1122.92 L 650.778 1122.95 L 712.252 1122.92 C 714.191 1122.92 716.388 1122.93 718.743 1122.94 C 728.946 1123 742.108 1123.08 750.093 1122.05 C 764.965 1120.06 778.444 1112.26 787.578 1100.35 C 801.044 1082.96 800.208 1051.46 799.54 1026.3 C 799.404 1021.17 799.274 1016.29 799.275 1011.86 L 799.232 893.357 C 799.232 889.616 799.19 885.367 799.146 880.814 C 798.957 861.374 798.715 836.386 801.369 821.693 C 807.266 789.049 834.623 761.122 868.073 757.003 C 879.139 755.641 891.484 755.761 903.263 755.876 C 906.294 755.905 909.287 755.935 912.212 755.938 L 984.314 756.056 L 1079.44 756.058 C 1084.28 756.038 1089.15 756.007 1094.04 755.975 C 1106.67 755.894 1119.43 755.812 1132 755.927 C 1142.7 756.024 1155.87 760.538 1156.82 773.375 C 1157.75 785.785 1157.63 798.968 1157.52 811.894 C 1157.49 815.801 1157.45 819.684 1157.45 823.516 L 1157.29 912.585 L 1157.42 1000.91 C 1157.43 1005.48 1157.51 1010 1157.59 1014.46 C 1158.11 1044.12 1158.6 1071.28 1137.02 1095.48 C 1121.59 1112.8 1104.7 1121.37 1081.1 1122.66 C 1066.59 1123.2 1050.98 1123.12 1035.78 1123.03 C 1030.26 1123 1024.79 1122.97 1019.45 1122.97 L 902.374 1122.92 C 897.519 1122.92 892.403 1122.77 887.155 1122.61 C 851.486 1121.57 809.707 1120.34 802.082 1164 C 800.277 1176.8 800.592 1205.02 800.815 1225.06 C 800.875 1230.37 800.928 1235.11 800.933 1238.83 L 800.812 1386.04 L 1146.2 1385.94 L 1233.09 1385.96 C 1235.6 1385.96 1238.09 1385.97 1240.55 1385.98 C 1296.68 1386.17 1338.69 1386.31 1382.81 1341.96 C 1404.14 1320.89 1418.67 1293.93 1424.54 1264.53 C 1428.39 1244.23 1428.12 1212.1 1427.91 1186.72 C 1427.86 1181.32 1427.82 1176.23 1427.82 1171.62 L 1427.85 1038.12 L 1427.77 556.317 C 1427.76 555.246 1427.76 554.181 1427.75 553.122 C 1427.67 535.969 1427.6 520.518 1414.15 507.595 C 1407.64 501.341 1399.26 497.394 1390.3 496.359 C 1384.35 495.687 1372.45 495.764 1363.97 495.819 C 1361.9 495.832 1360.04 495.844 1358.51 495.844 L 1301.58 495.856 L 1117.15 495.916 L 810.534 495.952 L 713.457 495.919 C 708.831 495.911 703.099 495.767 696.899 495.612 Z"></path></svg><b>Pulfra</b></a></div></footer></div><!--$--><!--/$--><script src="/_next/static/chunks/3z5q_p4msz2ha.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n6:I[68027,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"default\",1]\n:HL[\"/_next/static/chunks/15hlwnd6ubtrf.css\",\"style\"]\n:HL[\"/_next/static/media/Geist_Regular-s.p.40nwhrotoqrlc.ttf\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/ttf\"}]\n:HL[\"/_next/static/media/Geist_SemiBold-s.p.23x7l04wrb53x.ttf\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/ttf\"}]\n2:Ta0e,"])</script><script>self.__next_f.push([1,"html[data-theme-mode=\"auto\"][data-theme=\"dark\"] .sp-root { --sp-bg: #0A0D13 !important; --sp-surface: #10141C !important; --sp-panel: #0C1017 !important; --sp-line: #1E2430 !important; --sp-line-soft: #181D27 !important; --sp-line-strong: #2A3140 !important; --sp-hover-bg: rgba(233,236,242,0.04) !important; --sp-ink: #E9ECF2 !important; --sp-dim: #A0A8BA !important; --sp-faint: #80899C !important; --sp-track: #1B212C !important; --sp-green: #2FD19F !important; --sp-green-soft: #0F2721 !important; --sp-amber: #F5A524 !important; --sp-amber-soft: #2A2113 !important; --sp-amber-ring: #4A3617 !important; --sp-red: #FF6B66 !important; --sp-red-soft: #2C1718 !important; --sp-red-ring: #4D2224 !important; --sp-blue: #7AA2FF !important; --sp-blue-soft: #142036 !important; --sp-neutral: #A0A8BA !important; --sp-neutral-soft: rgba(233,236,242,0.04) !important; --sp-neutral-ring: #1E2430 !important; --sp-brand: #8B91E8 !important; --sp-accent-text: #A3A8F0 !important; --sp-on-accent: #0A0D13 !important; --sp-on-state: #0A0D13 !important; --sp-accent-user: #8B91E8 !important; --sp-shadow: none !important; --sp-selection: rgba(139,145,232,0.32) !important; --sp-font: var(--font-geist), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif !important; }\n@media (prefers-color-scheme: dark) { html[data-theme-mode=\"auto\"]:not([data-theme=\"light\"]) .sp-root { --sp-bg: #0A0D13 !important; --sp-surface: #10141C !important; --sp-panel: #0C1017 !important; --sp-line: #1E2430 !important; --sp-line-soft: #181D27 !important; --sp-line-strong: #2A3140 !important; --sp-hover-bg: rgba(233,236,242,0.04) !important; --sp-ink: #E9ECF2 !important; --sp-dim: #A0A8BA !important; --sp-faint: #80899C !important; --sp-track: #1B212C !important; --sp-green: #2FD19F !important; --sp-green-soft: #0F2721 !important; --sp-amber: #F5A524 !important; --sp-amber-soft: #2A2113 !important; --sp-amber-ring: #4A3617 !important; --sp-red: #FF6B66 !important; --sp-red-soft: #2C1718 !important; --sp-red-ring: #4D2224 !important; --sp-blue: #7AA2FF !important; --sp-blue-soft: #142036 !important; --sp-neutral: #A0A8BA !important; --sp-neutral-soft: rgba(233,236,242,0.04) !important; --sp-neutral-ring: #1E2430 !important; --sp-brand: #8B91E8 !important; --sp-accent-text: #A3A8F0 !important; --sp-on-accent: #0A0D13 !important; --sp-on-state: #0A0D13 !important; --sp-accent-user: #8B91E8 !important; --sp-shadow: none !important; --sp-selection: rgba(139,145,232,0.32) !important; --sp-font: var(--font-geist), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif !important; } }"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",16],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/15hlwnd6ubtrf.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/27slg4b-iiqdh.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/chunks/158myu8e_yme3.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"geist_151c7eb0-module__6iYX4a__variable\",\"data-theme-mode\":\"auto\",\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"(function(){try{var m=document.documentElement.dataset.themeMode;var s=null;try{s=localStorage.getItem(\\\"pulfra_status_theme\\\")}catch(e){}var t=(m===\\\"light\\\"||m===\\\"dark\\\")?m:((s===\\\"light\\\"||s===\\\"dark\\\")?s:(window.matchMedia(\\\"(prefers-color-scheme: dark)\\\").matches?\\\"dark\\\":\\\"light\\\"));document.documentElement.dataset.theme=t;}catch(e){}})();\"}}],null,[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$2\"}}]]}],\"$L3\"]}]]}],{\"children\":[\"$L4\",{},null,false,null]},null,false,null],\"$L5\",false]],\"m\":\"$undefined\",\"G\":[\"$6\",[\"$L7\"]],\"S\":true,\"h\":null,\"s\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"kqEGyK0TDbb9yCk1F1x3R\"}\n"])</script><script>self.__next_f.push([1,"8:I[39756,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"default\"]\n9:I[37457,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"default\"]\na:I[92824,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\",\"/_next/static/chunks/20nka78aqgq-i.js\",\"/_next/static/chunks/1v0pd3-tdwb9c.js\"],\"OwnAutoNotFoundSwitcher\"]\nb:I[92824,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\",\"/_next/static/chunks/20nka78aqgq-i.js\",\"/_next/static/chunks/1v0pd3-tdwb9c.js\"],\"OwnAutoThemeSwitcher\"]\nc:I[78383,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\",\"/_next/static/chunks/20nka78aqgq-i.js\",\"/_next/static/chunks/1v0pd3-tdwb9c.js\"],\"default\"]\nd:I[97367,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"OutletBoundary\"]\ne:\"$Sreact.suspense\"\n10:I[97367,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"ViewportBoundary\"]\n12:I[97367,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"MetadataBoundary\"]\n3:[\"$\",\"body\",null,{\"children\":[\"$\",\"$L8\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L9\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"$La\",null,{\"brand\":{\"company\":\"Pulfra\",\"logoUrl\":\"/images/logo.svg\",\"accentColor\":null,\"supportUrl\":\"mailto:hello@pulfra.com\",\"showBranding\":true},\"homeHref\":\"/\"}],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]\n"])</script><script>self.__next_f.push([1,"4:[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"$Lb\",null,{\"data\":{\"company\":\"Pulfra\",\"lastUpdated\":\"Dec 31, 2026 · 23:32 UTC\",\"lastUpdatedIso\":\"2026-12-31T23:32:30.601Z\",\"banner\":{\"state\":\"operational\",\"title\":\"All systems operational\"},\"displayState\":\"operational\",\"tabTitle\":\"Status · Pulfra\",\"services\":[{\"id\":\"app\",\"name\":\"App\",\"desc\":\"Web app and dashboard\",\"status\":\"operational\",\"uptime90\":[]},{\"id\":\"checks\",\"name\":\"Checks\",\"desc\":\"Uptime checks and scheduling\",\"status\":\"operational\",\"uptime90\":[]},{\"id\":\"alerts\",\"name\":\"Alerts\",\"desc\":\"Incident alerts and notifications\",\"status\":\"operational\",\"uptime90\":[]},{\"id\":\"api\",\"name\":\"API\",\"desc\":\"Public API\",\"status\":\"operational\",\"uptime90\":[]},{\"id\":\"status-pages\",\"name\":\"Status pages\",\"desc\":\"Hosted customer status pages\",\"status\":\"operational\",\"uptime90\":[]}],\"serviceGroups\":[{\"title\":null,\"services\":\"$4:props:children:0:0:props:data:services\"}],\"maintenance\":[],\"pastMaintenance\":[],\"archiveUrl\":null,\"stats\":{\"uptime30\":\"—\",\"incidentsThisWeek\":0,\"avgResponse\":\"—\"},\"incidents\":[],\"logoUrl\":\"/images/logo.svg\",\"websiteUrl\":\"https://pulfra.com\",\"supportUrl\":\"mailto:hello@pulfra.com\",\"announcement\":null,\"announcementTone\":\"info\",\"historyDays\":90,\"allowSubscriptions\":false,\"timezoneMode\":\"local\",\"theme\":\"auto\",\"showBranding\":true,\"showHeartbeat\":true,\"rssFeed\":true,\"feedUrl\":\"/feed.xml\",\"showStats\":false,\"emptyHistorySubtitle\":\"No incidents have been reported.\",\"staticTimes\":true,\"richUpdateText\":true,\"historyLimit\":5,\"archiveLabel\":\"View all history\"}}],[\"$\",\"$Lc\",null,{\"version\":\"412203545168\"}]],[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/20nka78aqgq-i.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/chunks/1v0pd3-tdwb9c.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$Ld\",null,{\"children\":[\"$\",\"$e\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@f\"}]}]]}]\n"])</script><script>self.__next_f.push([1,"5:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L10\",null,{\"children\":\"$L11\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L12\",null,{\"children\":[\"$\",\"$e\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L13\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}]\n7:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/15hlwnd6ubtrf.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n"])</script><script>self.__next_f.push([1,"11:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n"])</script><script>self.__next_f.push([1,"14:I[27201,[\"/_next/static/chunks/27slg4b-iiqdh.js\",\"/_next/static/chunks/158myu8e_yme3.js\"],\"IconMark\"]\nf:null\n"])</script><script>self.__next_f.push([1,"13:[[\"$\",\"title\",\"0\",{\"children\":\"Status · Pulfra\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"All systems operational. Service status and incident history for Pulfra.\"}],[\"$\",\"link\",\"2\",{\"rel\":\"canonical\",\"href\":\"https://status.pulfra.com/\"}],[\"$\",\"link\",\"3\",{\"rel\":\"alternate\",\"type\":\"application/rss+xml\",\"href\":\"https://status.pulfra.com/feed.xml\",\"title\":\"Pulfra status\"}],[\"$\",\"meta\",\"4\",{\"property\":\"og:title\",\"content\":\"Status · Pulfra\"}],[\"$\",\"meta\",\"5\",{\"property\":\"og:description\",\"content\":\"All systems operational. Service status and incident history for Pulfra.\"}],[\"$\",\"meta\",\"6\",{\"property\":\"og:url\",\"content\":\"https://status.pulfra.com/\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:site_name\",\"content\":\"Pulfra\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:image\",\"content\":\"https://status.pulfra.com/og.png?v=bb4426af\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:image:alt\",\"content\":\"Pulfra status\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"13\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:title\",\"content\":\"Status · Pulfra\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:description\",\"content\":\"All systems operational. Service status and incident history for Pulfra.\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:image\",\"content\":\"https://status.pulfra.com/og.png?v=bb4426af\"}],[\"$\",\"link\",\"17\",{\"rel\":\"shortcut icon\",\"href\":\"/status-icon/operational.svg?v=2\",\"type\":\"image/svg+xml\"}],[\"$\",\"link\",\"18\",{\"rel\":\"icon\",\"href\":\"/status-icon/operational.svg?v=2\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L14\",\"19\",{}]]\n"])</script></body></html>

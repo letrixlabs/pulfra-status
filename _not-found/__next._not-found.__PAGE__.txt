@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[92824,["/_next/static/chunks/27slg4b-iiqdh.js","/_next/static/chunks/158myu8e_yme3.js","/_next/static/chunks/1v0pd3-tdwb9c.js"],"OwnAutoNotFoundSwitcher"]
+3:I[97367,["/_next/static/chunks/27slg4b-iiqdh.js","/_next/static/chunks/158myu8e_yme3.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"brand":{"company":"Pulfra","logoUrl":"/images/logo.svg","accentColor":null,"supportUrl":"mailto:hello@pulfra.com","showBranding":true},"homeHref":"/"}],[["$","script","script-0",{"src":"/_next/static/chunks/1v0pd3-tdwb9c.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kqEGyK0TDbb9yCk1F1x3R"}
+5:null
